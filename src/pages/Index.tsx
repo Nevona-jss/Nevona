@@ -1,6 +1,7 @@
-import { useRef, useState, useCallback, lazy, Suspense } from "react";
+import { useEffect, useRef, useState, useCallback, lazy, Suspense } from "react";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
+import CareersSection from "@/components/CareersSection";
 import Footer from "@/components/Footer";
 
 const WhyUsSection = lazy(() => import("@/components/WhyUsSection"));
@@ -9,6 +10,14 @@ const PortfolioSection = lazy(() => import("@/components/PortfolioSection"));
 const TechStackSection = lazy(() => import("@/components/TechStackSection"));
 const ProcessSection = lazy(() => import("@/components/ProcessSection"));
 const ContactSection = lazy(() => import("@/components/ContactSection"));
+
+// Run after the lazy home sections have mounted on a direct anchor visit.
+function HomeAnchor() {
+  useEffect(() => {
+    document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
+  }, []);
+  return null;
+}
 
 const Index = () => {
   const sectionsRef = useRef<HTMLDivElement>(null);
@@ -57,6 +66,8 @@ const Index = () => {
           <ServicesSection />
           <PortfolioSection />
           <TechStackSection />
+          <CareersSection />
+          <HomeAnchor />
           <ProcessSection />
           <ContactSection />
         </Suspense>

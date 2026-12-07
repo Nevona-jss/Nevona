@@ -1,0 +1,165 @@
+[
+  {
+    "slug": "ai-engineer",
+    "open": true,
+    "applyUrl": "https://forms.gle/BDiSrqmQaJQCb5ym9",
+    "content": {
+      "uz": {
+        "title": "AI Engineer",
+        "location": "Toshkent · Ajou universiteti",
+        "openings": "1–2 ta bo‘sh o‘rin",
+        "salary": "Ish haqi: Suhbat asosida kelishiladi",
+        "summary": "Ishlab chiqarish uskunalari, kompyuter ko‘rishi va robototexnika uchun AI modellarini yarating.",
+        "intro": "NEVONA jamoasiga tajribali AI Engineer qidirilmoqda. Sanoat loyihalarini rivojlantirish doirasida biz ishlab chiqarish uskunalari ma’lumotlari, Machine Vision, Digital Twins va robototexnika yo‘nalishlarida AI modellarini ishlab chiqish va integratsiya qilish uchun mutaxassislarni ishga taklif qilamiz.",
+        "sections": [
+          {
+            "title": "Asosiy vazifalar",
+            "items": [
+              "Loyiha talablari asosida AI modellarini loyihalash, o‘qitish (train) va tekshirish (validate).",
+              "Ishlab chiqarish uskunalari sensor ma’lumotlari va videolardan foydalanib, anomaliyalarni aniqlash, prognozlash va video tahlil funksiyalarini yaratish.",
+              "AI modellarini veb-xizmatlar, Digital Twin platformalari yoki robototexnika tizimlariga integratsiya qilish."
+            ]
+          },
+          {
+            "title": "Talablar",
+            "items": [
+              "Sun’iy intellekt yoki turdosh yo‘nalishlar bo‘yicha kamida 4 yillik bakalavr yoki undan yuqori darajadagi oliy ma’lumot.",
+              "Bakalavriatdan so‘ng AI, Data Analytics yoki tegishli dasturiy ta’minot ishlab chiqish sohasida kamida 1 yillik professional tajriba.",
+              "Ma’lumotlarni qayta ishlash hamda Machine Learning / Deep Learning modellarini yaratishda Python’dan foydalanish tajribasi.",
+              "Ingliz tilida erkin muloqot qila olish."
+            ]
+          },
+          {
+            "title": "Ustunliklar",
+            "items": [
+              "PyTorch yoki TensorFlow bilan ishlash tajribasi.",
+              "OpenCV yordamida video tahlil (Computer Vision) tajribasi.",
+              "AI modellarini ishga tushirish (deployment) bo‘yicha ko‘nikmalar.",
+              "Ishlab chiqarish, Digital Twins yoki robototexnika loyihalarida ishtirok etganlik.",
+              "Koreys tilida muloqot qila olish."
+            ]
+          }
+        ],
+        "applyText": "Rezyume (CV) hamda asosiy loyihalardagi rolingiz va natijalaringiz haqida qisqacha ma’lumotni yuboring. Agar mavjud bo‘lsa, portfolio yoki GitHub havolasini ham qo‘shing.",
+        "closing": "Agar siz sanoat AI, Digital Twins va robototexnika loyihalarida ishlashga qiziqsangiz — biz bilan bog‘laning!"
+      },
+      "en": {
+        "title": "AI Engineer",
+        "location": "Tashkent · Ajou University",
+        "openings": "1–2 openings",
+        "salary": "Salary to be agreed during the interview",
+        "summary": "Develop AI models for industrial equipment, machine vision and robotics.",
+        "intro": "NEVONA is looking for experienced AI engineers to develop and integrate models for industrial projects involving equipment data, machine vision, digital twins and robotics.",
+        "sections": [
+          {
+            "title": "Responsibilities",
+            "items": [
+              "Design, train and validate AI models against project requirements.",
+              "Use industrial sensor data and video to detect anomalies, forecast outcomes and analyze footage.",
+              "Integrate AI models into web services, digital twin platforms or robotic systems."
+            ]
+          },
+          {
+            "title": "Requirements",
+            "items": [
+              "A four-year bachelor’s degree or higher in artificial intelligence or a related field.",
+              "At least one year of professional experience after graduation in AI, data analytics or related software development.",
+              "Experience using Python to process data and build machine learning or deep learning models.",
+              "Fluency in English."
+            ]
+          },
+          {
+            "title": "Preferred qualifications",
+            "items": [
+              "Experience with PyTorch or TensorFlow.",
+              "Experience analyzing video with OpenCV.",
+              "Experience deploying AI models.",
+              "Experience on manufacturing, digital twin or robotics projects.",
+              "Ability to communicate in Korean."
+            ]
+          }
+        ],
+        "applyText": "Send your CV and a brief description of your role and results on key projects. Include a portfolio or GitHub link if available.",
+        "closing": "If you’re interested in working on industrial AI, digital twins and robotics, we’d like to hear from you."
+      },
+      "ru": {
+        "title": "Инженер по искусственному интеллекту",
+        "location": "Ташкент · Университет Аджу",
+        "openings": "1–2 места",
+        "salary": "Зарплата обсуждается на собеседовании",
+        "summary": "Разрабатывайте модели ИИ для промышленного оборудования, машинного зрения и робототехники.",
+        "intro": "NEVONA приглашает опытных инженеров по ИИ для разработки и внедрения моделей в промышленных проектах. Мы работаем с данными оборудования, машинным зрением, цифровыми двойниками и робототехникой.",
+        "sections": [
+          {
+            "title": "Основные задачи",
+            "items": [
+              "Проектировать, обучать и проверять модели ИИ с учётом требований проекта.",
+              "Использовать данные промышленных датчиков и видеозаписи для выявления аномалий, прогнозирования и видеоаналитики.",
+              "Интегрировать модели в веб-сервисы, платформы цифровых двойников или робототехнические системы."
+            ]
+          },
+          {
+            "title": "Требования",
+            "items": [
+              "Диплом бакалавра по программе длительностью не менее четырёх лет или более высокая степень в области ИИ или смежной специальности.",
+              "Не менее года профессионального опыта после бакалавриата в сфере ИИ, анализа данных или разработки ПО в смежной области.",
+              "Опыт обработки данных и создания моделей машинного или глубокого обучения на Python.",
+              "Свободное владение английским языком."
+            ]
+          },
+          {
+            "title": "Будет плюсом",
+            "items": [
+              "Опыт работы с PyTorch или TensorFlow.",
+              "Опыт анализа видео с помощью OpenCV.",
+              "Навыки развёртывания моделей ИИ.",
+              "Участие в проектах в области производства, цифровых двойников или робототехники.",
+              "Умение общаться на корейском языке."
+            ]
+          }
+        ],
+        "applyText": "Пришлите резюме и кратко опишите свою роль и результаты в ключевых проектах. Если есть портфолио или профиль на GitHub, приложите ссылку.",
+        "closing": "Если вам интересно работать над промышленными проектами в области ИИ, цифровых двойников и робототехники, будем рады вашему отклику."
+      },
+      "kr": {
+        "title": "AI 엔지니어",
+        "location": "타슈켄트 · 아주대학교",
+        "openings": "채용 인원 1~2명",
+        "salary": "급여는 면접 시 협의합니다",
+        "summary": "산업 장비, 머신 비전, 로봇 공학에 활용할 AI 모델을 개발합니다.",
+        "intro": "NEVONA에서 산업 프로젝트를 함께할 경력 AI 엔지니어를 모집합니다. 생산 설비 데이터, 머신 비전, 디지털 트윈 및 로봇 공학 분야에서 AI 모델을 개발하고 시스템에 통합하는 역할입니다.",
+        "sections": [
+          {
+            "title": "주요 업무",
+            "items": [
+              "프로젝트 요구 사항에 맞춰 AI 모델을 설계하고 학습 및 검증합니다.",
+              "생산 설비의 센서 데이터와 영상을 활용해 이상 탐지, 예측 및 영상 분석 기능을 개발합니다.",
+              "AI 모델을 웹 서비스, 디지털 트윈 플랫폼 또는 로봇 시스템에 통합합니다."
+            ]
+          },
+          {
+            "title": "지원 자격",
+            "items": [
+              "인공지능 또는 관련 분야의 4년제 학사 이상 학위",
+              "학사 학위 취득 후 AI, 데이터 분석 또는 관련 소프트웨어 개발 분야에서 1년 이상의 실무 경험",
+              "Python을 활용한 데이터 처리 및 머신러닝 또는 딥러닝 모델 개발 경험",
+              "영어로 원활하게 의사소통할 수 있는 분"
+            ]
+          },
+          {
+            "title": "우대 사항",
+            "items": [
+              "PyTorch 또는 TensorFlow 사용 경험",
+              "OpenCV를 활용한 영상 분석 경험",
+              "AI 모델 배포 역량",
+              "제조, 디지털 트윈 또는 로봇 공학 프로젝트 참여 경험",
+              "한국어 의사소통 능력"
+            ]
+          }
+        ],
+        "applyText": "이력서와 함께 주요 프로젝트에서 맡은 역할과 성과를 간략히 작성해 보내 주세요. 포트폴리오나 GitHub 링크가 있다면 함께 첨부해 주세요.",
+        "closing": "산업용 AI, 디지털 트윈 및 로봇 공학 프로젝트에 관심 있는 분들의 지원을 기다립니다."
+      }
+    }
+  }
+]

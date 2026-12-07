@@ -10,7 +10,20 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [locale, setLocale] = useState<Locale>("uz");
+  const [locale, setLocale] = useState<Locale>(() => {
+    try {
+      const saved = sessionStorage.getItem("nevona.locale");
+      if (saved === "en" || saved === "uz" || saved === "ru" || saved === "kr") return saved;
+    } catch { /* Storage can be disabled in private browsing. */ }
+    return "uz";
+  });
+
+  React.useEffect(() => {
+    document.documentElement.lang = locale === "kr" ? "ko" : locale;
+    try {
+      sessionStorage.setItem("nevona.locale", locale);
+    } catch { /* Language switching still works without storage. */ }
+  }, [locale]);
 
   const t = useCallback(
     (key: string) => translations[locale][key] || key,

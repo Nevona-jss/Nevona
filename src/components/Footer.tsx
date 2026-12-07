@@ -2,7 +2,11 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import logo from "@/assets/logo.svg";
 
 const scrollTo = (href: string) => {
-  const el = document.querySelector(href);
+  if (window.location.pathname !== "/") {
+      window.location.assign("/" + href);
+      return;
+    }
+    const el = document.querySelector(href);
   if (el) el.scrollIntoView({ behavior: "smooth" });
 };
 
@@ -11,6 +15,7 @@ const navLinks = [
   { key: "nav.services", href: "#services" },
   { key: "nav.portfolio", href: "#portfolio" },
   { key: "nav.tech", href: "#tech" },
+  { key: "nav.careers", href: "#careers" },
   { key: "nav.contact", href: "#contact" },
 ];
 

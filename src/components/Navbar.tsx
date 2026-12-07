@@ -29,11 +29,16 @@ const Navbar = () => {
     { key: "nav.services", href: "#services" },
     { key: "nav.portfolio", href: "#portfolio" },
     { key: "nav.tech", href: "#tech" },
+    { key: "nav.careers", href: "#careers" },
     { key: "nav.contact", href: "#contact" },
   ];
 
   const scrollTo = (href: string) => {
     setIsOpen(false);
+    if (window.location.pathname !== "/") {
+      window.location.assign("/" + href);
+      return;
+    }
     const el = document.querySelector(href);
     el?.scrollIntoView({ behavior: "smooth" });
   };
@@ -48,7 +53,7 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between py-4">
-        <a href="#home" className="flex items-center gap-3">
+        <a href="/#home" className="flex items-center gap-3">
           <img src={logo} alt="NEVONA" className="h-10 w-10" />
           <span className="font-display text-xl font-bold tracking-tight text-foreground">
             NEVONA
@@ -56,7 +61,7 @@ const Navbar = () => {
         </a>
 
         {/* Desktop Nav */}
-        <div className="hidden items-center gap-8 md:flex">
+        <div className="hidden items-center gap-4 lg:gap-8 md:flex">
           {navItems.map((item) => (
             <button
               key={item.key}
